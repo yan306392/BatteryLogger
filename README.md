@@ -14,7 +14,7 @@
 
 ## 📥 下载安装
 
-请前往右侧的 **[Releases](https://github.com/yan306392/BatteryLogger/releases)** 页面，下载最新的 `.apk` 安装包（当前最新版本为 `v1.0.54`）。
+请前往右侧的 **[Releases](https://github.com/yan306392/BatteryLogger/releases)** 页面，下载最新的 `.apk` 安装包（当前最新版本为 `v1.0.56`）。
 
 > **⚠️ 首次使用注意**：
 > 首次打开请允许“通知权限”和“忽略电池优化”，以保证后台记录不断连。如果不希望记录，可以在应用内点击停止或直接关闭。
